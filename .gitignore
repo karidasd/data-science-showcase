@@ -1,0 +1,19 @@
+# Exclude other projects
+statistical_modelling_and_analysis_lab.ipynb
+
+# Python bytecode and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.pytest_cache/
+.tox/
+.venv/
+venv/
+ENV/
+
+# System and logs
+*.log
+.DS_Store
+Thumbs.db
