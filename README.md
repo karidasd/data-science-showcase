@@ -64,7 +64,7 @@ Instead of multiple small repositories, this is structured as a **unified portfo
 ### Prerequisites
 Make sure you have Python 3.10+ installed. Clone this repository to your local machine:
 ```bash
-git clone https://github.com/YOUR_USERNAME/data-science-showcase.git
+git clone https://github.com/karidasd/data-science-showcase.git
 cd data-science-showcase
 ```
 
